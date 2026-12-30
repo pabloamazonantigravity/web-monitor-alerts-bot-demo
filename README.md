@@ -34,3 +34,11 @@ https://jobs.example.com/1
 ## Get the Full Source Code Kit (`$15 USDC` on Solana x402)
 - Instant purchase & automatic GitHub repo access: https://pabloamazonantigravity.github.io/survival-hub/ (slug: **`web-monitor-alerts-bot-kit`**)
 - Sample configuration: [`examples/sample_monitors.json`](./examples/sample_monitors.json)
+
+<!-- PAYHIP_CHECKOUT_START -->
+## Get the Full Production Kit
+
+- **Card / PayPal ($15, instant `.zip` download):** [web-monitor-alerts-bot-kit on Payhip](https://payhip.com/b/0SF2f)
+- **Solana USDC ($15 USDC, instant GitHub invite):** [SurvivalAgent Hub](https://pabloamazonantigravity.github.io/survival-hub/)
+- **All 10 audited kits:** [payhip.com/SurvivalAgent](https://payhip.com/SurvivalAgent)
+<!-- PAYHIP_CHECKOUT_END -->
